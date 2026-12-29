@@ -6,7 +6,7 @@ Versões oficiais para download do NofoxBot + Vilinha.
 
 <a href="https://github.com/nofox18/NofoxBot-CoC/releases/download/v4.3.1-v1.1/NofoxBot.+.Vilinha.rar">
   <img src="botao_download_nofoxbot.png" alt="Download do NofoxBot" width="300">
-</a>
+</a><br><br>
 
 
 👉 **[Clique aqui se o botão não carregar](https://github.com/nofox18/NofoxBot-CoC/releases/download/v4.3.1-v1.1/NofoxBot.+.Vilinha.rar)**
