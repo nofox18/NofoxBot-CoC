@@ -4,7 +4,7 @@ Versões oficiais para download do NofoxBot + Vilinha.
 
 ## 📥 Download Direto
 
-[![Baixar NofoxBot](https://shields.io)](https://github.com/nofox18/NofoxBot-CoC/releases/download/v4.3.1-v1.1/NofoxBot.+.Vilinha.rar)
+[![Baixar NofoxBot]](https://github.com/nofox18/NofoxBot-CoC/releases/download/v4.3.1-v1.1/NofoxBot.+.Vilinha.rar)
 
 👉 **[Clique aqui se o botão não carregar](https://github.com/nofox18/NofoxBot-CoC/releases/download/v4.3.1-v1.1/NofoxBot.+.Vilinha.rar)**
 
